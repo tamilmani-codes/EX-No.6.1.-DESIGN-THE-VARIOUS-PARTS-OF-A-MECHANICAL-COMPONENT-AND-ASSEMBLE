@@ -34,7 +34,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 2.In the same sketch, draw the two Ø6 upper-left holes and the remaining Ø4 holes using Center Diameter Circle, and add the 15 mm slot using Center-to-Center Slot. Align every feature with the drawing and click Finish Sketch.
 
 3.Extrude to 4mm.
-<img width="1556" height="692" alt="Screenshot 2026-12-06 160323" src="https://github.com/user-attachments/assets/a9354028-6163-405e-9958-a39fa4a6446e" />
+
 ### STEP 3: 
 1.choose New Component under Operation, then click OK
 
@@ -44,23 +44,21 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 4.Extrude the part to 4mm.
 
-<img width="1196" height="645" alt="Screenshot 2026-12-06 162457" src="https://github.com/user-attachments/assets/0935cb97-5dfc-469e-ab74-97cfa227a685" />
 
 ### STEP 4:
 1.Draw a Circle of diameter 4mm and extrude it to 10mm
-<img width="1475" height="667" alt="Screenshot 2026-12-06 161003" src="https://github.com/user-attachments/assets/b1b2b25f-351c-42ce-99c8-fc5544fa891b" />
 
 ### STEP 5:
 1.Draw two end circles with their centres 45 mm apart. Join them with two tangent lines, using the Line tool and Tangent constraint to form a neck 36.34 mm long. Add a Ø6 hole at the centre of each end circle. The overall length should be 55 mm. Click Finish Sketch.
 
 2.Extrude the structure to 4mm.
-<img width="1721" height="673" alt="Screenshot 2026-12-06 160847" src="https://github.com/user-attachments/assets/565d7123-f997-4991-a759-ddea5cac67de" />
+
 
 ### STEP 6:
 1.Select the Top Plane and click Create Sketch. Use the Line tool to draw the finger profile with long edges of 113 and 74 mm; notch dimensions of 12, 30, and 4.59 mm; angles of 44.96° and 154.44°; and tip dimensions of 7 and 9.9 mm. Draw the bottom end with an R6 curve and two R3 holes 25 mm apart. The overall size should be 149.84 × 58.99 mm. Use Fillet to add the R3 corners, then click Finish Sketch.
 
 2.Extrude the structure to 4mm
-<img width="942" height="760" alt="Screenshot 2026-12-06 164750" src="https://github.com/user-attachments/assets/b8968aef-9eba-4f3c-b8db-221cafe453a9" />
+
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
